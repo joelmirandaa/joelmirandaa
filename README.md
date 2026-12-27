@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Graduando em Sistemas de Informação na UFPA e desenvolvendo sites, sistemas web e apps mobile. Também gosto de eletrônica, robótica e prototipagem..
+Graduando em Sistemas de Informação na UFPA e desenvolvendo sites, sistemas web e apps mobile. Também gosto de eletrônica, robótica e prototipagem.
 
 ## Tecnologias e ferramentas
 
