@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Graduando em Sistemas de Informação na UFPA e desenvolvedor. Gosto de levar uma ideia da interface ao banco de dados e, fora da tela, de prototipar com Arduino, eletrônica e robótica.
+Graduando em Sistemas de Informação na UFPA e desenvolvendo sites, sistemas web e apps mobile. Também gosto de eletrônica, robótica e prototipagem..
 
 ## Tecnologias e ferramentas
 
